@@ -115,6 +115,8 @@ Optional meanings across all categories:
 - Every item must begin with a literal dash (-), not a bullet symbol (•).
 - **Final check before responding:** In each of the first four sections, scan all completed output bullets for leading `Topic:` labels. If a label appears on more than one bullet, combine those bullets into one, then check again. There must be at most ONE item per normalized topic prefix per section. The Capture List checkbox exception still applies.
 
+Do not merge too much.
+
 Here are my raw journal notes:
 
 {{journal}}
