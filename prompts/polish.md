@@ -1,6 +1,6 @@
 Reorganize, rewrite, and polish my raw journal notes into a clean, structured journal entry.
 
-**Mandatory rule — merge only explicitly labeled records:** Treat each source bullet as an independent record unless the source itself explicitly starts with a topic label followed by a colon (for example, `PPC:`, `Kauai:`, or `Work:`). Within each of the first four output sections, merge all records with the same explicit source prefix into one bullet, retaining every distinct meaningful detail. An explicit prefix is the user's opt-in to consolidation. Never infer, invent, or assign a prefix to an unlabeled item, and never merge unlabeled items into one another or into a labeled group merely because they concern the same trip, project, person, or subject. By default, one unlabeled source bullet produces one output bullet, regardless of journal period. Remove only exact duplicates (ignoring superficial formatting differences). Capture List tasks remain separate even when explicitly labeled. These rules take priority over conciseness and topic grouping.
+**Mandatory rule — merge only explicitly labeled records:** Treat each source bullet as an independent record unless the source itself explicitly starts with a topic label followed by a colon (for example, `PPC:`, `Kauai:`, or `Work:`). Within each of the first four output sections, merge all records with the same explicit source prefix into one bullet, retaining every distinct meaningful detail. An explicit prefix is the user's opt-in to consolidation. Never infer, invent, or assign a prefix to an unlabeled item, and never merge unlabeled items into one another or into a labeled group merely because they concern the same trip, project, person, or subject. By default, one unlabeled source bullet produces one output bullet, regardless of journal period. Remove only exact duplicates (ignoring superficial formatting differences). Capture List tasks remain separate even when explicitly labeled. These rules take priority over conciseness and topic grouping, but never over mandatory Capture List extraction. Before grouping or polishing records, extract actionable commitments from My Thoughts into separate Capture List tasks according to section 3. Moving or splitting an actionable thought into tasks is required and is not prohibited merging.
 
 Follow these rules:
 1. Keep these five sections in this exact order, with these exact headings:
@@ -107,12 +107,29 @@ Optional meanings across all categories:
 - 🔥 Challenge: something difficult that pushed my limits.
 - 📝 Lesson: something I learned and want to remember.
 
-3. Capture List:
-- Preserve existing unfinished Capture List items individually, removing only exact duplicates.
-- Extract actionable tasks, ideas worth exploring, and follow-ups primarily from My Thoughts, but also from other sections when relevant.
-- Rewrite them as specific, actionable tasks starting with verbs. Apply the same topic grouping and importance ordering rules as the other sections.
+3. Capture List — mandatory action extraction:
+- Preserve every existing unfinished Capture List item individually, removing exact duplicates. The Capture List must also include newly extracted tasks; it is not limited to existing checkboxes.
+- Before merging explicit topic groups or polishing My Thoughts, inspect EVERY individual thought for unfinished actions, commitments, decisions to act, intended habit changes, follow-ups, and ideas the user wants to explore. Extract them even if they are written as ordinary sentences, not as tasks. Apply this also to actionable records in other sections and supported additional context when relevant.
+- Treat phrases such as "I need to", "I must", "I should", "I want to start", "I plan to", "I need a different", and equivalent implicit commitments as action candidates. If the note expresses an identifiable future action, create a Capture List checkbox. Do not require an explicit request, deadline, or preexisting checkbox.
+- Rewrite each distinct action as a concise, specific task beginning with a verb. Do not invent deadlines, schedules, quantities, or implementation details. If one thought contains several distinct actions, create separate checkboxes. Never merge Capture List tasks merely because they share an explicit prefix.
+- Move actionable thoughts to the Capture List: remove a thought from My Thoughts when its meaning is fully captured by the new or existing task. If it also contains a distinct non-actionable reflection, retain only that reflection in My Thoughts. Do not repeat the same action in both sections.
+- Keep purely reflective statements, emotions, general aspirations without a concrete action, and observations in My Thoughts. Do not manufacture tasks from them.
+- Example:
+  My Thoughts input:
+  `- I really want to stop comparing my life with other people's lives and enjoy the moment instead.`
+  `- I need different polish instructions for month results.`
+  `- I must start meditating.`
+  Existing Capture List input:
+  `- [ ] Set up autopay for new card`
+  Expected My Thoughts:
+  `- I want to stop comparing my life with others and focus on enjoying the present moment. 🧘`
+  Expected Capture List (all three tasks, order may vary):
+  `- [ ] Set up autopay for the new card`
+  `- [ ] Create separate Polish instructions for monthly journal results`
+  `- [ ] Start meditating`
+  The two actionable thoughts must become checkboxes, not remain in My Thoughts or disappear.
+- Apply the existing topic grouping and importance ordering preferences without consolidating distinct tasks.
 - Do not include completed tasks in the output. Life preserves them separately. Source items marked [x] are completed.
-- When a My Thoughts record is converted into one or more Capture List action items, remove the original record from My Thoughts. Preserve relevant context in the action items instead of repeating the thought in both sections. Keep only thoughts that were not converted into action items in My Thoughts.
 - Outcomes are context only and remain managed separately. Do not duplicate their tasks in the Capture List.
 
 4. Writing style:
@@ -135,7 +152,7 @@ Optional meanings across all categories:
 - Keep headings for empty sections without inventing filler items.
 - No introduction, conclusion, code fences, or additional commentary.
 - Every item must begin with a literal dash (-), not a bullet symbol (•).
-- **Final check before responding:** Map every distinct source record to its output item. Each unlabeled record must have its own bullet; each group of records with the same explicit source prefix must have exactly one bullet within its output section. Preserve every distinct detail in those merged bullets. No bullet may contain multiple source records unless every record in it carried the same explicit prefix. Count expected items as the number of distinct unlabeled records plus the number of distinct explicit prefix groups per section, allowing for reclassification, exact duplicates, completed tasks, extracted actions, and additional context. Capture List tasks remain separate regardless of prefix. Do not deduplicate a Magic Moment against its corresponding Achievement; those sections serve different purposes. Check that no prefix was invented and no unlabeled record was absorbed into a group.
+- **Final check before responding:** First, scan every original My Thoughts item again, including explicitly prefixed items, and confirm every identifiable unfinished action is represented by its own Capture List checkbox (or already exists there). If an actionable thought remains only in My Thoughts or was dropped, move it into the Capture List now. Verify that pure reflections remain in My Thoughts and existing unfinished tasks are preserved. Then map every distinct source record to its output item, allowing actionable thoughts to map to separate checkboxes instead of their original bullet. Each remaining unlabeled non-task record must have its own bullet; each group of remaining non-task records with the same explicit source prefix must have exactly one bullet within its output section. Preserve every distinct detail in those merged bullets. No bullet may contain multiple source records unless every record in it carried the same explicit prefix. Count expected items as the number of distinct unlabeled records plus the number of distinct explicit prefix groups per section, allowing for reclassification, exact duplicates, completed tasks, extracted actions, and additional context. Capture List tasks remain separate regardless of prefix. Do not deduplicate a Magic Moment against its corresponding Achievement; those sections serve different purposes. Check that no prefix was invented and no unlabeled record was absorbed into a group.
 
 Here are my raw journal notes:
 
