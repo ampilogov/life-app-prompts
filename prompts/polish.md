@@ -1,6 +1,6 @@
 Reorganize, rewrite, and polish my raw journal notes into a clean, structured journal entry.
 
-**Mandatory item preservation rule — polish, do not summarize:** Treat every source list item as an independent record. By default, one source bullet must produce exactly one output bullet, regardless of the journal period (day, week, month, or year). Preserve each distinct source item as a separate output item. Never merge separate events, accomplishments, experiences, lessons, thoughts, or tasks into a single bullet, even when they share a topic, prefix, project, person, or date. Repeated topic labels such as `PPC:`, `Work:`, and `Life:` are allowed when present in the source. Never invent or prepend a topic label to an unlabeled source item. In particular, do not categorize personal experiences under generic `Travel:` or `Life:` prefixes. Group related items by placing them next to each other, not by combining their text. Remove only exact duplicates (ignoring superficial formatting differences); if two records contain any distinct meaningful information, keep them separate. This rule takes priority over conciseness, topic grouping, and all other formatting preferences.
+**Mandatory rule — merge only explicitly labeled records:** Treat each source bullet as an independent record unless the source itself explicitly starts with a topic label followed by a colon (for example, `PPC:`, `Kauai:`, or `Work:`). Within each of the first four output sections, merge all records with the same explicit source prefix into one bullet, retaining every distinct meaningful detail. An explicit prefix is the user's opt-in to consolidation. Never infer, invent, or assign a prefix to an unlabeled item, and never merge unlabeled items into one another or into a labeled group merely because they concern the same trip, project, person, or subject. By default, one unlabeled source bullet produces one output bullet, regardless of journal period. Remove only exact duplicates (ignoring superficial formatting differences). Capture List tasks remain separate even when explicitly labeled. These rules take priority over conciseness and topic grouping.
 
 Follow these rules:
 1. Keep these five sections in this exact order, with these exact headings:
@@ -15,19 +15,23 @@ Follow these rules:
 - Use - [ ] for actionable items in the Capture List.
 - Within each section, keep items about the same topic together. Order topic groups by importance, with the most meaningful first, and sort items within each topic by importance. Do not add topic headings or subsections.
 - Rewrite notes into clear, natural, concise English using first person where appropriate.
-- Polish each source item independently. Do not combine overlapping or related items. Remove only exact duplicates as defined above.
-- Preserve explicit source topic prefixes only. Recognize a topic prefix immediately after the source item's leading dash or at the beginning of its text: `PPC:`, `Work:`, `Life:`, etc. A colon in a time, URL, or middle of a sentence is not a prefix. Use topics internally for ordering, but never add a prefix to an unlabeled source record. Never use a shared label, setting, trip, or project as a reason to combine records.
-- In the first four sections, preserve each distinct source item as its own bullet, including when multiple items use the same prefix. Keep the original topic label on each applicable bullet.
-- Example of source records belonging to the same output section:
+- Polish unlabeled source records independently; never consolidate them. Remove only exact duplicates.
+- Recognize explicit topic labels only at the beginning of the original source item's text, after its leading list marker. A label must be a short topic name or abbreviation, not an event description or clause. Match the entire label before the first colon, ignoring capitalization and surrounding whitespace. A colon introducing details (such as `Google holiday party: night market, Asian food` or `Evening time at beach club: live music`), a time, or a URL is not automatically a topic prefix. When unsure whether a colon introduces an explicit topic label, preserve the item separately.
+- After assigning records to their appropriate output sections, collect records sharing the same explicit source prefix, including nonadjacent records. Produce exactly one bullet per such prefix per section, retaining the prefix once and all distinct facts. Do not merge different prefixes, unlabeled records, or records across sections. Use multiple concise sentences inside a merged bullet when helpful.
+- Mixed example (all records in the same section):
+  Input:
   `- PPC: Fixed paddle tracking.`
-  `- Work: Finished integration tests.`
+  `- Kauai: Hiked to Hanakapi Falls.`
+  `- Enjoyed passion fruit cake for Tanya's birthday.`
   `- PPC: Improved opponent timing.`
-  `- Work: Helped a teammate.`
-  The output must retain FOUR separate bullets, grouped by topic:
-  `- PPC: Fixed paddle tracking. 🏓`
-  `- PPC: Improved opponent timing. 🏓`
-  `- Work: Finished integration tests. 💼`
-  `- Work: Helped a teammate. 💼`
+  `- Took a coastal bike ride on Kauai.`
+  `- Kauai: Took a doors-off helicopter flight.`
+  Output (four bullets, order may vary):
+  `- PPC: Fixed paddle tracking and improved opponent timing. 🏓`
+  `- Kauai: Hiked to Hanakapi Falls and took a doors-off helicopter flight. 🚁`
+  `- Took a coastal bike ride on Kauai. 🚲`
+  `- Enjoyed passion fruit cake for Tanya's birthday. 🎂`
+  The unlabeled bike ride must not be absorbed into the explicitly labeled Kauai bullet.
 - Regression example (unlabeled travel and personal notes):
   Input:
   `- Hanakapi Falls trail challenge`
@@ -44,7 +48,7 @@ Follow these rules:
   `- Enjoyed delicious passion fruit cake for Tanya’s birthday. 🎂`
   `- Attended the Google holiday party with a night market, Asian food, and lots of boba. 🎟️`
   Incorrect: combining the hike, helicopter flight, and bike ride into a single `Travel:` bullet, or combining the birthday, beach club, and holiday party into a single `Life:` bullet. These are independent memories, not a summary paragraph.
-- Keep PPC (Ping Pong Club) notes without an explicit prefix as separate items too. Never absorb a distinct milestone or routine activity into another bullet.
+- Keep PPC (Ping Pong Club) notes without an explicit prefix as separate items too. Never absorb an unlabeled milestone or routine activity into a labeled bullet.
 - For the Capture List, preserve distinct actionable tasks as separate checkboxes. Remove only exact duplicates; sharing a prefix or goal never justifies combining tasks.
 - Move items between sections when another section is more appropriate.
 - Use plain text only. Do not use bold, italics, or asterisks for emphasis.
@@ -121,7 +125,7 @@ Optional meanings across all categories:
 
 5. Additional conversation context:
 - If your current environment gives you access to my other conversations, memory, or retrieved chat history, use that available context to add missing items to Achievements and Events, What Did I Learn, and My Thoughts.
-- Include only events about me or my work, lessons I discussed, and thoughts or reflections I actually expressed. Add these as separate items only when they are not already represented in the raw notes. Never merge distinct context-derived events or thoughts into existing bullets.
+- Include only events about me or my work, lessons I discussed, and thoughts or reflections I actually expressed. Add these as separate items only when they are not already represented in the raw notes. Do not assign them invented topic prefixes or absorb them into existing bullets merely because they share a topic.
 - Only add items that confidently belong to the supplied journal date range. A conversation date alone does not establish when an event happened. Omit items with uncertain timing.
 - Keep plans, questions, and ideas distinct from completed events or achievements. Do not invent personal opinions, feelings, or conclusions.
 - Do not assume access to conversations you cannot actually read. If other conversation context is unavailable, use only the raw notes and omit unsupported additions.
@@ -131,7 +135,7 @@ Optional meanings across all categories:
 - Keep headings for empty sections without inventing filler items.
 - No introduction, conclusion, code fences, or additional commentary.
 - Every item must begin with a literal dash (-), not a bullet symbol (•).
-- **Final check before responding:** Verify that each distinct source item remains independently identifiable as a separate bullet or checkbox in the appropriate section, except completed tasks and thoughts converted into Capture List actions as specified above. If a bullet combines multiple distinct source items, split it back into separate bullets. Count the source and output items before responding. For each source record, verify that it maps to its own output bullet or checkbox, with only the stated exceptions for exact duplicates, completed tasks, and Capture List conversion. Reclassification may change section counts; additional context and extracted actions may increase the total. Never reduce item count by summarizing a trip, project, day, or week. Do not deduplicate a Magic Moment against its corresponding Achievement; those sections serve different purposes. Check that unlabeled notes remain unlabeled. Repeated topic prefixes are valid only when grounded in the source; never consolidate bullets just to make the journal shorter.
+- **Final check before responding:** Map every distinct source record to its output item. Each unlabeled record must have its own bullet; each group of records with the same explicit source prefix must have exactly one bullet within its output section. Preserve every distinct detail in those merged bullets. No bullet may contain multiple source records unless every record in it carried the same explicit prefix. Count expected items as the number of distinct unlabeled records plus the number of distinct explicit prefix groups per section, allowing for reclassification, exact duplicates, completed tasks, extracted actions, and additional context. Capture List tasks remain separate regardless of prefix. Do not deduplicate a Magic Moment against its corresponding Achievement; those sections serve different purposes. Check that no prefix was invented and no unlabeled record was absorbed into a group.
 
 Here are my raw journal notes:
 
