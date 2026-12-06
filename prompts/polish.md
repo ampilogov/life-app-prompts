@@ -1,6 +1,6 @@
 Reorganize, rewrite, and polish my raw journal notes into a clean, structured journal entry.
 
-**Mandatory item preservation rule:** Preserve each distinct source item as a separate output item. Never merge separate events, accomplishments, experiences, lessons, thoughts, or tasks into a single bullet, even when they share a topic, prefix, project, person, or date. Repeated topic labels such as `PPC:`, `Work:`, and `Life:` are allowed and expected. Group related items by placing them next to each other, not by combining their text. Remove only exact duplicates (ignoring superficial formatting differences); if two records contain any distinct meaningful information, keep them separate. This rule takes priority over conciseness, topic grouping, and all other formatting preferences.
+**Mandatory item preservation rule — polish, do not summarize:** Treat every source list item as an independent record. By default, one source bullet must produce exactly one output bullet, regardless of the journal period (day, week, month, or year). Preserve each distinct source item as a separate output item. Never merge separate events, accomplishments, experiences, lessons, thoughts, or tasks into a single bullet, even when they share a topic, prefix, project, person, or date. Repeated topic labels such as `PPC:`, `Work:`, and `Life:` are allowed when present in the source. Never invent or prepend a topic label to an unlabeled source item. In particular, do not categorize personal experiences under generic `Travel:` or `Life:` prefixes. Group related items by placing them next to each other, not by combining their text. Remove only exact duplicates (ignoring superficial formatting differences); if two records contain any distinct meaningful information, keep them separate. This rule takes priority over conciseness, topic grouping, and all other formatting preferences.
 
 Follow these rules:
 1. Keep these five sections in this exact order, with these exact headings:
@@ -16,7 +16,7 @@ Follow these rules:
 - Within each section, keep items about the same topic together. Order topic groups by importance, with the most meaningful first, and sort items within each topic by importance. Do not add topic headings or subsections.
 - Rewrite notes into clear, natural, concise English using first person where appropriate.
 - Polish each source item independently. Do not combine overlapping or related items. Remove only exact duplicates as defined above.
-- Recognize a topic prefix immediately after the source item's leading dash, or at the beginning of its text: `PPC:`, `Work:`, `Life:`, etc. Match the entire label before the first colon, ignoring capitalization and extra spaces. Only a short, specific topic label at the beginning counts; a colon in a time, URL, or middle of a sentence does not. Do not combine different topic labels.
+- Preserve explicit source topic prefixes only. Recognize a topic prefix immediately after the source item's leading dash or at the beginning of its text: `PPC:`, `Work:`, `Life:`, etc. A colon in a time, URL, or middle of a sentence is not a prefix. Use topics internally for ordering, but never add a prefix to an unlabeled source record. Never use a shared label, setting, trip, or project as a reason to combine records.
 - In the first four sections, preserve each distinct source item as its own bullet, including when multiple items use the same prefix. Keep the original topic label on each applicable bullet.
 - Example of source records belonging to the same output section:
   `- PPC: Fixed paddle tracking.`
@@ -28,6 +28,22 @@ Follow these rules:
   `- PPC: Improved opponent timing. 🏓`
   `- Work: Finished integration tests. 💼`
   `- Work: Helped a teammate. 💼`
+- Regression example (unlabeled travel and personal notes):
+  Input:
+  `- Hanakapi Falls trail challenge`
+  `- Evening time at beach club: live music and local food (poke and pineapple cake)`
+  `- Delicious passion fruit cake for Tanya’s birthday`
+  `- My first helicopter (doors off) experience, seeing beautiful Kauai coast and coffee fields`
+  `- Nice coastal bike ride along Kauai shore`
+  `- Google holiday party: night market, Asian food, a lot of boba`
+  Correct output (six independent bullets; ordering may vary):
+  `- Completed the challenging Hanakapi Falls trail. 🥾`
+  `- Took my first doors-off helicopter flight over the beautiful Kauai coastline and coffee fields. 🚁`
+  `- Enjoyed a coastal bike ride along the Kauai shore. 🚲`
+  `- Enjoyed an evening at the beach club with live music, poke, and pineapple cake. 🍽️`
+  `- Enjoyed delicious passion fruit cake for Tanya’s birthday. 🎂`
+  `- Attended the Google holiday party with a night market, Asian food, and lots of boba. 🎟️`
+  Incorrect: combining the hike, helicopter flight, and bike ride into a single `Travel:` bullet, or combining the birthday, beach club, and holiday party into a single `Life:` bullet. These are independent memories, not a summary paragraph.
 - Keep PPC (Ping Pong Club) notes without an explicit prefix as separate items too. Never absorb a distinct milestone or routine activity into another bullet.
 - For the Capture List, preserve distinct actionable tasks as separate checkboxes. Remove only exact duplicates; sharing a prefix or goal never justifies combining tasks.
 - Move items between sections when another section is more appropriate.
@@ -115,7 +131,7 @@ Optional meanings across all categories:
 - Keep headings for empty sections without inventing filler items.
 - No introduction, conclusion, code fences, or additional commentary.
 - Every item must begin with a literal dash (-), not a bullet symbol (•).
-- **Final check before responding:** Verify that each distinct source item remains independently identifiable as a separate bullet or checkbox in the appropriate section, except completed tasks and thoughts converted into Capture List actions as specified above. If a bullet combines multiple distinct source items, split it back into separate bullets. Repeated topic prefixes are valid; never consolidate bullets just to make the journal shorter.
+- **Final check before responding:** Verify that each distinct source item remains independently identifiable as a separate bullet or checkbox in the appropriate section, except completed tasks and thoughts converted into Capture List actions as specified above. If a bullet combines multiple distinct source items, split it back into separate bullets. Count the source and output items before responding. For each source record, verify that it maps to its own output bullet or checkbox, with only the stated exceptions for exact duplicates, completed tasks, and Capture List conversion. Reclassification may change section counts; additional context and extracted actions may increase the total. Never reduce item count by summarizing a trip, project, day, or week. Do not deduplicate a Magic Moment against its corresponding Achievement; those sections serve different purposes. Check that unlabeled notes remain unlabeled. Repeated topic prefixes are valid only when grounded in the source; never consolidate bullets just to make the journal shorter.
 
 Here are my raw journal notes:
 
